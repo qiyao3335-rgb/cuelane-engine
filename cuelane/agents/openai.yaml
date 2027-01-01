@@ -1,0 +1,4 @@
+interface:
+  display_name: "CueLane 字幕避让"
+  short_description: "按整段运动轨迹安排字幕与标注，避开关键动作，减少位置跳动"
+  default_prompt: "用 $cuelane 检查这段字幕会不会挡住动作，先给出可行位置和依据。"

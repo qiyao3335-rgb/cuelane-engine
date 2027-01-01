@@ -1,0 +1,7 @@
+{
+  "viewport": [640,360], "tick_rate": 600, "fps": [24,1],
+  "font":"Arial", "font_size":32, "insets":[16,16,16,16], "gap":8, "switch_cost":5,
+  "slots":[{"id":"bottom","at":[320,283],"cost":0},{"id":"top","at":[320,60],"cost":3}],
+  "slide":{"from":"bottom","id":"fitted","limit":150,"cost":1},
+  "tracks":[{"id":"hand","keys":[[0,12,260,56,56],[600,96,260,56,56],[1200,244,260,56,56]]}]
+}
