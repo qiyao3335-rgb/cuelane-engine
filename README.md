@@ -1,27 +1,43 @@
-# CueLane
+# CueLane · Subtitle placement
 
-**Place subtitles around moving subjects without making the words jump.** CueLane checks the whole time a caption is on screen. Supply a few motion keyframes and candidate anchors. Get a position for each caption, the reasons other positions failed, or an explicit no-fit result.
+**A hand moves into the subtitles. Can both lines stay at the bottom?** CueLane checks motion between keyframes, finds the smallest safe shift and can export positioned ASS subtitles from SRT.
 
-**让字幕避开动作，又尽量留在原来的位置。** 输入物体的运动关键帧和字幕的显示时间。引擎会检查两帧之间的运动，在整段里选择合适的位置。没有空间时，返回放不下的那一句和受影响的对象。
+一只手伸进字幕区，第二句会挡住动作。两句一起往右挪多少，能留在原来的高度，又不让字幕跳来跳去？输入主体的运动关键帧和字幕框，CueLane 会算出可用的位置。放不下时，它会指出冲突的字幕和对象。
 
-[Quick start](#quick-start) · [中文说明](#中文说明) · [Input examples](cuelane/references/examples) · [MIT](LICENSE)
+[Download ZIP](https://github.com/qiyao3335-rgb/cuelane-engine/archive/refs/heads/main.zip) · [中文说明](#中文说明) · [Input examples](cuelane/references/examples) · [Agent guide](cuelane/SKILL.md) · [MIT](LICENSE)
 
-## Quick start
+![The hand approaches x = 300. Adding an 8 px gap moves the caption from x = 215 to x = 308, a shift of 93 px.](docs/example-shift.svg)
 
-Use Python 3.12. The geometry engine uses only the standard library. Run from the repository root.
+**Try it offline.** Unzip, open the repository folder and run this with Python 3.12. The geometry example needs only the standard library.
 
 ~~~sh
-python -I -B cuelane/scripts/cuelane.py cuelane/references/examples/geometry.json --explain
 python -I -B cuelane/scripts/cuelane.py cuelane/references/examples/geometry.json --slide bottom --limit 150
 ~~~
-
-In the [example scene](cuelane/references/examples/geometry.json), a hand approaches the second caption. Both cues can stay at the top for a total cost of 2 with zero switches. To keep both at the bottom, the second command finds every feasible integer shift between −150 and +150 pixels.
 
 ~~~json
 {"ok":true,"dx":93,"allowed":[[93,150]]}
 ~~~
 
-The hand's right edge approaches x = 300. Add 8 pixels of clearance and subtract the second caption's original left edge at x = 215. Moving both captions right by **93 pixels** is enough. A 92-pixel shift would violate the clearance.
+**93 px is the minimum.** Try changing `150` to `92`. The result is `NO_COMMON_SHIFT`. Set it to `93` and exactly one solution remains. The engine uses the supplied boxes and tracks. It does not detect hands in video.
+
+把上限改成 92 像素就无解，改成 93 像素恰好够。想试自己的字幕，可从 [SRT 示例](cuelane/references/examples/sample.srt) 开始。导出 ASS 另需 FFmpeg 和字体。
+
+### Choose a tool · 按任务选
+
+- **Timing** · [CueGraph](https://github.com/qiyao3335-rgb/cuegraph-engine) calculates which picture and sound cues move when an action changes.
+- **Captions** · Use CueLane to plan positions across a shot and check them with the actual subtitle renderer.
+
+[Report a result or problem](https://github.com/qiyao3335-rgb/cuelane-engine/issues/new) · 欢迎反馈实际用途、预期和结果。只需提供脱敏后的最小示例。
+
+## Quick start
+
+To let CueLane choose between top and bottom instead, run this in the same folder.
+
+~~~sh
+python -I -B cuelane/scripts/cuelane.py cuelane/references/examples/geometry.json --explain
+~~~
+
+Both cues can stay at the top for a total cost of 2 with zero switches. To keep both at the bottom, the [example scene](cuelane/references/examples/geometry.json) requires 8 pixels of clearance. The hand’s right edge approaches x = 300 and the second caption starts at x = 215. The smallest safe shift is **300 + 8 − 215 = 93 pixels**.
 
 ### Use from an agent or editor
 
@@ -61,7 +77,7 @@ The checker verifies the included skill files and runs the tests in a temporary 
 
 [输入格式与限制](cuelane/references/jobs.md) · [助手调用指引](cuelane/SKILL.md) · [源码](cuelane/scripts) · [独立测试](tests)
 
-示例中，一只手会移到第二句字幕的位置。第一条命令允许换行位，两句都提前排在上方。第二条命令保留原来的高度，算出整组至少右移 93 像素。相邻关键帧之间也会检查。字幕已排好时，先看预检里的实际字体、位置和冲突原因，再决定是否另存 ASS。轨迹、边距或字幕时序有变化就重新计算。
+示例中，一只手会移到第二句字幕的位置。使用 `--explain` 时允许换行位，两句都提前排在上方。使用 `--slide bottom` 时保留原来的高度，整组至少右移 93 像素。相邻关键帧之间也会检查。字幕已排好时，先看预检里的实际字体、位置和冲突原因，再决定是否另存 ASS。轨迹、边距或字幕时序有变化就重新计算。
 
 只做几何规划时，调用单个 cuelane.py 即可。要使用助手技能，保留 cuelane 文件夹中的相对路径。配合 [CueGraph](https://github.com/qiyao3335-rgb/cuegraph-engine) 调整镜头节奏时，先确定时间，再排字幕。两个工具也可以各自独立使用。
 

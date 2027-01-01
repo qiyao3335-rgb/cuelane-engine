@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="294" viewBox="0 0 1000 294" role="img" aria-labelledby="title desc">
+  <title id="title">Move both captions 93 pixels right</title>
+  <desc id="desc">The second caption sets the minimum shared shift. The right edge of the moving hand approaches x = 300 pixels. To leave an 8 pixel gap, the caption's left edge must move from x = 215 to x = 308. Moving both captions 93 pixels right keeps them at the bottom.</desc>
+  <rect width="1000" height="294" rx="18" fill="#0c1b30"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f1f7ff">
+    <text x="32" y="45" font-size="34" font-weight="bold">Move both captions 93 px right</text>
+    <text x="967" y="44" text-anchor="end" font-size="24" fill="#bed1e7">Hand limit at x = 300 px</text>
+    <path d="M32 64H968" stroke="#344c65" stroke-width="2"/>
+    <g font-size="25" font-weight="bold">
+      <text x="32" y="105">Before</text>
+      <text x="32" y="209">After</text>
+    </g>
+    <g font-size="23" fill="#bed1e7">
+      <text x="32" y="134">x = 215 px</text>
+      <text x="32" y="238">x = 308 px</text>
+    </g>
+    <!-- Horizontal scale: x = 232 + 2.4 * (source_x - 215). -->
+    <rect x="232" y="90" width="504" height="44" rx="6" fill="#38536e"/>
+    <rect x="455.2" y="194" width="504" height="44" rx="6" fill="#62e8c8"/>
+    <g fill="#ffd071">
+      <rect x="301.6" y="81.2" width="134.4" height="61.6" rx="6"/>
+      <rect x="301.6" y="185.2" width="134.4" height="61.6" rx="6"/>
+    </g>
+    <g font-size="24" font-weight="bold" text-anchor="middle" fill="#0c1b30">
+      <text x="368.8" y="120">Hand</text>
+      <text x="368.8" y="224">Hand</text>
+      <text x="586" y="120" fill="#f1f7ff">Caption 2</text>
+      <text x="707.2" y="224">Caption 2</text>
+    </g>
+    <path d="M232 134V164 M455.2 164V194" stroke="#bed1e7" stroke-width="2" stroke-dasharray="4 4"/>
+    <path d="M232 164H282 M405 164H442" stroke="#62e8c8" stroke-width="4"/>
+    <path d="M455.2 164L437 155V173Z" fill="#62e8c8"/>
+    <text x="343.6" y="172" font-size="24" font-weight="bold" text-anchor="middle" fill="#62e8c8">+93 px</text>
+    <path d="M436 251V261 M455.2 242V261 M436 256H455.2 M445.6 256V271H482" fill="none" stroke="#ffd071" stroke-width="2.5"/>
+    <text x="495" y="279" font-size="23" font-weight="bold" fill="#ffd071">8 px gap</text>
+    <text x="959" y="279" font-size="23" text-anchor="end" fill="#bed1e7">300 + 8 = 308 px</text>
+  </g>
+</svg>
