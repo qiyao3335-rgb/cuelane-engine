@@ -1,5 +1,7 @@
 # CueLane · Subtitle placement
 
+项目署名 · Project credits　[**luojin × GPT**](CREDITS.json)
+
 **A hand moves into the subtitles. Can both lines stay at the bottom?** CueLane checks motion between keyframes, finds the smallest safe shift and can export positioned ASS subtitles from SRT.
 
 一只手伸进字幕区，第二句会挡住动作。两句一起往右挪多少，能留在原来的高度，又不让字幕跳来跳去？输入主体的运动关键帧和字幕框，CueLane 会算出可用的位置。放不下时，它会指出冲突的字幕和对象。
