@@ -1,0 +1,242 @@
+{
+  "ok": true,
+  "cost": 2,
+  "switches": 0,
+  "placements": [
+    {
+      "id": "1",
+      "span": [
+        0,
+        1200
+      ],
+      "slot": "fitted",
+      "rect": [
+        312,
+        267,
+        200,
+        34
+      ],
+      "glyphs": [
+        314,
+        269,
+        196,
+        30
+      ],
+      "at": [
+        413,
+        283
+      ],
+      "frames": [
+        0,
+        48
+      ]
+    },
+    {
+      "id": "2",
+      "span": [
+        1200,
+        2400
+      ],
+      "slot": "fitted",
+      "rect": [
+        308,
+        267,
+        210,
+        39
+      ],
+      "glyphs": [
+        310,
+        269,
+        206,
+        35
+      ],
+      "at": [
+        413,
+        283
+      ],
+      "frames": [
+        48,
+        96
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "1",
+      "blocked": []
+    },
+    {
+      "id": "2",
+      "blocked": [
+        {
+          "slot": "bottom",
+          "reason": "OCCLUSION",
+          "track": "ferry",
+          "interval": [
+            "60900/37",
+            "2400"
+          ],
+          "witness": "74850/37",
+          "tracks": [
+            "ferry"
+          ],
+          "track_count": 1
+        }
+      ]
+    }
+  ],
+  "segment_pairs": 6,
+  "slide": {
+    "ok": true,
+    "dx": 93,
+    "allowed": [
+      [
+        93,
+        150
+      ]
+    ],
+    "slot": "fitted",
+    "at": [
+      413,
+      283
+    ]
+  },
+  "tick_rate": 600,
+  "font_requested": "Liberation Sans",
+  "fonts_used": [
+    "LiberationSans"
+  ],
+  "cues": 2,
+  "output_bytes": 735,
+  "sha256": "19925a276bb498d441916675fbbc66b188dd81b98a5380a2e95adc412706cda2",
+  "saved": true,
+  "warnings": [],
+  "fps": [
+    24,
+    1
+  ],
+  "layout": {
+    "viewport": [
+      640,
+      360
+    ],
+    "insets": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "switch_cost": 5,
+    "tracks": [
+      {
+        "id": "ferry",
+        "keys": [
+          [
+            0,
+            12,
+            260,
+            56,
+            56
+          ],
+          [
+            1200,
+            96,
+            260,
+            56,
+            56
+          ],
+          [
+            2400,
+            244,
+            260,
+            56,
+            56
+          ]
+        ]
+      }
+    ],
+    "gap": 8,
+    "cues": [
+      {
+        "id": "1",
+        "span": [
+          0,
+          1200
+        ],
+        "options": [
+          {
+            "id": "bottom",
+            "rect": [
+              219,
+              267,
+              200,
+              34
+            ],
+            "cost": 0
+          },
+          {
+            "id": "top",
+            "rect": [
+              219,
+              44,
+              200,
+              34
+            ],
+            "cost": 3
+          },
+          {
+            "id": "fitted",
+            "rect": [
+              312,
+              267,
+              200,
+              34
+            ],
+            "cost": 1
+          }
+        ],
+        "cut": false
+      },
+      {
+        "id": "2",
+        "span": [
+          1200,
+          2400
+        ],
+        "options": [
+          {
+            "id": "bottom",
+            "rect": [
+              215,
+              267,
+              210,
+              39
+            ],
+            "cost": 0
+          },
+          {
+            "id": "top",
+            "rect": [
+              215,
+              44,
+              210,
+              39
+            ],
+            "cost": 3
+          },
+          {
+            "id": "fitted",
+            "rect": [
+              308,
+              267,
+              210,
+              39
+            ],
+            "cost": 1
+          }
+        ],
+        "cut": false
+      }
+    ]
+  }
+}

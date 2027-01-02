@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cue,Liberation Sans,32,&H00EFFFFF,&H00FFFFFF,&H10201911,&H67221910,0,0,0,0,100,100,2,0,1,3,1.5,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,Cue,,0,0,0,,{\pos(413,283)\an5}There she is.
+Dialogue: 0,0:00:02.00,0:00:04.00,Cue,,0,0,0,,{\pos(413,283)\an5}Right on time.

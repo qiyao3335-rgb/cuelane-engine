@@ -1,0 +1,41 @@
+{
+  "viewport": [
+    640,
+    360
+  ],
+  "tick_rate": 600,
+  "fps": [
+    24,
+    1
+  ],
+  "font": "Liberation Sans",
+  "font_size": 32,
+  "insets": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "gap": 8,
+  "switch_cost": 5,
+  "slots": [
+    {
+      "id": "bottom",
+      "at": [
+        320,
+        283
+      ],
+      "cost": 0
+    }
+  ],
+  "slide": {
+    "from": "bottom",
+    "id": "fitted",
+    "limit": 150,
+    "cost": 1
+  },
+  "tracks": [],
+  "approved_fonts": [
+    "LiberationSans"
+  ]
+}

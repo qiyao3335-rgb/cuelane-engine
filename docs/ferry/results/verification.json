@@ -1,0 +1,81 @@
+{
+  "python": "3.12.16",
+  "ffmpeg": "7.1.6-0+deb13u1",
+  "limit_92": {
+    "ok": false,
+    "code": "NO_COMMON_SHIFT"
+  },
+  "limit_93": {
+    "ok": true,
+    "dx": 93,
+    "allowed": [
+      [
+        93,
+        93
+      ]
+    ]
+  },
+  "limit_150": {
+    "ok": true,
+    "dx": 93,
+    "allowed": [
+      [
+        93,
+        150
+      ]
+    ]
+  },
+  "original": {
+    "dx": 55,
+    "fonts": [
+      "LiberationSans"
+    ],
+    "sha256": "bf1aea0065fac30d6bac95900c033c7c2c16e7b62fc266839ff557f6024ed30b",
+    "warnings": [
+      "FONT_NOT_PINNED"
+    ],
+    "switches": 0
+  },
+  "before": {
+    "dx": 0,
+    "fonts": [
+      "LiberationSans"
+    ],
+    "sha256": "1ebec416c8f264fb4daf0a72c6e9cb535d5bbda02bb7c22f52fbb15fd62f5f9c",
+    "warnings": [],
+    "switches": 0,
+    "frames_checked": 96,
+    "frames_with_subtitle_alpha_inside_track": 26,
+    "first_frame": 70,
+    "last_frame": 95
+  },
+  "after": {
+    "dx": 93,
+    "fonts": [
+      "LiberationSans"
+    ],
+    "sha256": "19925a276bb498d441916675fbbc66b188dd81b98a5380a2e95adc412706cda2",
+    "warnings": [],
+    "switches": 0,
+    "frames_checked": 96,
+    "frames_with_subtitle_alpha_inside_track": 0,
+    "first_frame": null,
+    "last_frame": null
+  },
+  "demo": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "avg_frame_rate": "24/1",
+    "duration": "21.000000",
+    "nb_read_frames": "504"
+  },
+  "clean": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "avg_frame_rate": "24/1",
+    "duration": "4.000000",
+    "nb_read_frames": "96"
+  }
+}

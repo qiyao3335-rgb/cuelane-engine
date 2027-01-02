@@ -8,6 +8,12 @@
 
 [Download ZIP](https://github.com/qiyao3335-rgb/cuelane-engine/archive/refs/heads/main.zip) · [中文说明](#中文说明) · [Input examples](cuelane/references/examples) · [Agent guide](cuelane/SKILL.md) · [MIT](LICENSE)
 
+**[Watch the 21-second ferry demo](https://raw.githubusercontent.com/qiyao3335-rgb/cuelane-engine/main/docs/ferry/CueLane-Demo.mp4)** · [Download subtitles and check the results](docs/ferry/README.md) · [English overview](docs/ferry/CueLane-Overview.md)
+
+In this original shot, subtitle pixels entered the supplied ferry box in 26 of 96 frames before placement and zero afterward. Both lines moved 93 px right on the 640 × 360 layout. CueLane requires a supplied track and does not detect subjects automatically.
+
+[![Before and after: the caption clears the ferry after a 93 px shift.](docs/ferry/comparison.png)](https://raw.githubusercontent.com/qiyao3335-rgb/cuelane-engine/main/docs/ferry/CueLane-Demo.mp4)
+
 ![The hand approaches x = 300. Adding an 8 px gap moves the caption from x = 215 to x = 308, a shift of 93 px.](docs/example-shift.svg)
 
 **Try it offline.** Unzip, open the repository folder and run this with Python 3.12. The geometry example needs only the standard library.

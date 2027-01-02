@@ -1,0 +1,180 @@
+{
+  "ok": true,
+  "cost": 0,
+  "switches": 0,
+  "placements": [
+    {
+      "id": "1",
+      "span": [
+        0,
+        1200
+      ],
+      "slot": "bottom",
+      "rect": [
+        219,
+        267,
+        200,
+        34
+      ],
+      "glyphs": [
+        221,
+        269,
+        196,
+        30
+      ],
+      "at": [
+        320,
+        283
+      ],
+      "frames": [
+        0,
+        48
+      ]
+    },
+    {
+      "id": "2",
+      "span": [
+        1200,
+        2400
+      ],
+      "slot": "bottom",
+      "rect": [
+        215,
+        267,
+        210,
+        39
+      ],
+      "glyphs": [
+        217,
+        269,
+        206,
+        35
+      ],
+      "at": [
+        320,
+        283
+      ],
+      "frames": [
+        48,
+        96
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "1",
+      "blocked": []
+    },
+    {
+      "id": "2",
+      "blocked": []
+    }
+  ],
+  "segment_pairs": 0,
+  "slide": {
+    "ok": true,
+    "dx": 0,
+    "allowed": [
+      [
+        -150,
+        150
+      ]
+    ],
+    "slot": "fitted",
+    "at": [
+      320,
+      283
+    ]
+  },
+  "tick_rate": 600,
+  "font_requested": "Liberation Sans",
+  "fonts_used": [
+    "LiberationSans"
+  ],
+  "cues": 2,
+  "output_bytes": 735,
+  "sha256": "1ebec416c8f264fb4daf0a72c6e9cb535d5bbda02bb7c22f52fbb15fd62f5f9c",
+  "saved": true,
+  "warnings": [],
+  "fps": [
+    24,
+    1
+  ],
+  "layout": {
+    "viewport": [
+      640,
+      360
+    ],
+    "insets": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "switch_cost": 5,
+    "tracks": [],
+    "gap": 8,
+    "cues": [
+      {
+        "id": "1",
+        "span": [
+          0,
+          1200
+        ],
+        "options": [
+          {
+            "id": "bottom",
+            "rect": [
+              219,
+              267,
+              200,
+              34
+            ],
+            "cost": 0
+          },
+          {
+            "id": "fitted",
+            "rect": [
+              219,
+              267,
+              200,
+              34
+            ],
+            "cost": 1
+          }
+        ],
+        "cut": false
+      },
+      {
+        "id": "2",
+        "span": [
+          1200,
+          2400
+        ],
+        "options": [
+          {
+            "id": "bottom",
+            "rect": [
+              215,
+              267,
+              210,
+              39
+            ],
+            "cost": 0
+          },
+          {
+            "id": "fitted",
+            "rect": [
+              215,
+              267,
+              210,
+              39
+            ],
+            "cost": 1
+          }
+        ],
+        "cut": false
+      }
+    ]
+  }
+}

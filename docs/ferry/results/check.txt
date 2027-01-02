@@ -1,0 +1,33 @@
+test_bom_crlf_two_lines_exact (test_ass.Input.test_bom_crlf_two_lines_exact) ... ok
+test_core_io_and_bounds (test_ass.Input.test_core_io_and_bounds) ... ok
+test_frame_order_and_tick_grid (test_ass.Input.test_frame_order_and_tick_grid) ... ok
+test_json_and_invalid_fields (test_ass.Input.test_json_and_invalid_fields) ... ok
+test_multiple_obstructions_one_track_once_ordered (test_ass.Input.test_multiple_obstructions_one_track_once_ordered) ... ok
+test_reject_font_change_and_drift (test_ass.Input.test_reject_font_change_and_drift) ... ok
+test_reject_precision_index_markup_overlap (test_ass.Input.test_reject_precision_index_markup_overlap) ... ok
+test_failure_no_file_at_all (test_ass.Live.test_failure_no_file_at_all) ... ok
+test_fallback_if_no_common_shift (test_ass.Live.test_fallback_if_no_common_shift) ... ok
+test_font_fallback_pin_and_no_frames (test_ass.Live.test_font_fallback_pin_and_no_frames) ... ok
+test_hidden_outer_letters_rejected (test_ass.Live.test_hidden_outer_letters_rejected) ... ok
+test_roundtrip_unmodified_sources_identical_hash (test_ass.Live.test_roundtrip_unmodified_sources_identical_hash) ... ok
+test_changing_width_and_exact_clearance (test_cuelane_oracle.OracleTests.test_changing_width_and_exact_clearance) ... ok
+test_corner_graze_and_narrow_overlap (test_cuelane_oracle.OracleTests.test_corner_graze_and_narrow_overlap) ... ok
+test_cost_tie_prefers_fewer_changes_then_input_order (test_cuelane_oracle.OracleTests.test_cost_tie_prefers_fewer_changes_then_input_order) ... ok
+test_future_constraints_and_cut (test_cuelane_oracle.OracleTests.test_future_constraints_and_cut) ... ok
+test_half_open_track_and_first_blocked_cue (test_cuelane_oracle.OracleTests.test_half_open_track_and_first_blocked_cue) ... ok
+test_insets_and_viewport_boundaries (test_cuelane_oracle.OracleTests.test_insets_and_viewport_boundaries) ... ok
+test_reproducible_fuzz (test_cuelane_oracle.OracleTests.test_reproducible_fuzz) ... ok
+test_subframe_crossing_and_time_clipping (test_cuelane_oracle.OracleTests.test_subframe_crossing_and_time_clipping) ... ok
+test_ending_cue_and_starting_obstacle_do_not_overlap (test_slide_oracle.SlideOracleTests.test_ending_cue_and_starting_obstacle_do_not_overlap) ... ok
+test_equal_distance_prefers_negative_and_keeps_touching_edges (test_slide_oracle.SlideOracleTests.test_equal_distance_prefers_negative_and_keeps_touching_edges) ... ok
+test_fast_crossing_between_integer_times (test_slide_oracle.SlideOracleTests.test_fast_crossing_between_integer_times) ... ok
+test_reproducible_cases (test_slide_oracle.SlideOracleTests.test_reproducible_cases) ... ok
+test_separated_holes_and_a_single_surviving_center (test_slide_oracle.SlideOracleTests.test_separated_holes_and_a_single_surviving_center) ... ok
+test_single_integer_at_limit_and_vertical_insets (test_slide_oracle.SlideOracleTests.test_single_integer_at_limit_and_vertical_insets) ... ok
+test_two_feasible_cues_but_no_common_shift (test_slide_oracle.SlideOracleTests.test_two_feasible_cues_but_no_common_shift) ... ok
+test_width_and_height_change_with_gap (test_slide_oracle.SlideOracleTests.test_width_and_height_change_with_gap) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 3.930s
+
+OK
